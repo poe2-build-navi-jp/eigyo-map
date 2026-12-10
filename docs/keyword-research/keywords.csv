@@ -24,8 +24,8 @@ googleマップ ピン 複数,320,1280,1600,Googleマップ／ピン,ハウツ�
 案件管理,260,1040,1300,見込み客・商談管理,商用（ツール探し）,低,shoudan-shinchoku-kanri,一部,案件管理ツール（SaaS）の比較が上位。正面からは狙わない
 営業支援ツール,200,800,1000,CRM・SFA・営業ツール,商用（法人向け）,低,,なし,正面からは狙わない（大手が独占）。比較記事で間接的に
 ルート営業 きつい,200,800,1000,ルート営業,情報収集（キャリア）,低,,なし,狙うなら「きつさを減らす仕組み」切り口で。転職サイトが上位
-googleマップ 保存,200,800,1000,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
-googleマップ リスト 共有,200,800,1000,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
+googleマップ 保存,200,800,1000,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
+googleマップ リスト 共有,200,800,1000,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 営業 ノルマ,200,800,1000,営業の計画・段取り,情報収集（キャリア含む）,低,eigyo-norma-mokuhyou,一部,「ノルマがきつい」などキャリアの検索も多い。目標管理の切り口で拾う
 営業リスト,176,704,880,営業リスト,ハウツー,中,eigyo-list-tsukurikata,済,既存記事で対応
 外回り 営業,176,704,880,外回り営業,情報収集,中,,なし,新規（A）：外回り営業を効率よく回す方法（道具・アプリ）
@@ -35,8 +35,8 @@ googleマップ ピン,176,704,880,Googleマップ／ピン,ハウツー,高,goo
 営業報告書,176,704,880,営業報告,ハウツー,中,eigyo-houkoku-kakikata,一部,リライト：タイトルを「営業報告書の書き方」にする
 顧客管理 エクセル,144,576,720,顧客管理（エクセル・台帳）,ハウツー,中,kokyaku-daicho-tsukurikata / excel-kara-norikae,一部,リライト：kokyaku-daicho-tsukurikata のタイトルに「顧客管理表・エクセル」を入れる
 営業日報 テンプレート,144,576,720,営業日報,ハウツー,中,eigyo-nippo-kakikata,済,リライト：テンプレートをコピーできる形で載せる
-googleマップ リスト,118,472,590,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
-グーグルマップ 保存,118,472,590,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
+googleマップ リスト,118,472,590,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
+グーグルマップ 保存,118,472,590,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 グーグルマップ ピン 複数,118,472,590,Googleマップ／ピン,ハウツー,高,googlemap-pin-fukusu,済,既存記事で対応（2026-12-10 公開）
 ルート作成 アプリ,118,472,590,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
 見込み客,118,472,590,見込み客・商談管理,情報収集,中,mikomi-kyaku-kanri,一部,用語の意味を調べる検索も多い。記事冒頭に短い定義を置く
@@ -49,7 +49,7 @@ googleマップ リスト,118,472,590,Googleマップ／保存・リスト,ハ�
 営業 アプリ,64,256,320,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
 営業リスト 作り方,64,256,320,営業リスト,ハウツー,中,eigyo-list-tsukurikata,済,既存記事で対応
 営業 個人事業主,64,256,320,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,中,kojin-eigyo-dougu,一部,既存記事をリライト
-googleマップ リスト 色分け,64,256,320,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に色分け（アイコン）手順を追記
+googleマップ リスト 色分け,64,256,320,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 マイマップ アプリ,64,256,320,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
 訪問 マナー,64,256,320,営業マナー,ハウツー,中,houmon-mana,済,既存記事で対応
 営業 マナー,64,256,320,営業マナー,ハウツー,中,houmon-mana,済,既存記事で対応
@@ -70,8 +70,8 @@ crm 無料,52,208,260,CRM・SFA・営業ツール,商用（法人向け）,低,,
 営業 持ち物,34,136,170,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,中,houmon-mae-junbi-checklist,一部,リライト：houmon-mae-junbi-checklist の持ち物の節をチェックリストの形で厚くする（タイトルに「持ち物」あり。別記事は作らない）
 営業 フォロー,34,136,170,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,saihou-timing,済,既存記事で対応
 googleマップ ピン 色分け,34,136,170,Googleマップ／ピン,ハウツー,高,pin-iro-wake,一部,リライト：pin-iro-wake にGoogleマップでの色分け手順を追記
-googleマップ 行った場所,34,136,170,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
-グーグルマップ リスト,34,136,170,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
+googleマップ 行った場所,34,136,170,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
+グーグルマップ リスト,34,136,170,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 営業計画 立て方,34,136,170,営業の計画・段取り,ハウツー,中,eigyo-keikaku-tatekata,済,既存記事で対応
 顧客台帳,34,136,170,顧客管理（エクセル・台帳）,ハウツー,中,kokyaku-daicho-tsukurikata,済,既存記事で対応
 sfa 無料,28,112,140,CRM・SFA・営業ツール,商用（法人向け）,低,,なし,正面からは狙わない（大手が独占）。比較記事で間接的に
@@ -99,14 +99,14 @@ sfa 無料,28,112,140,CRM・SFA・営業ツール,商用（法人向け）,低,,
 地図 ピン アプリ,14,56,70,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,chizu-mieruka,一部,トップ・chizu-mieruka で拾う
 訪問記録 書き方,14,56,70,商談メモ・訪問記録,ハウツー,高,tantousha-memo-nokoshikata / tobikomi-houmon-kiroku / houmonbi-kiroku,一部,新規は作らない（記録・メモの記事が日報を含めて5本あり重複しやすい）。tantousha-memo-nokoshikata に「訪問記録」の言葉を入れる
 営業 引継ぎ 挨拶,14,56,70,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,houmonsaki-hikitsugi,済,既存記事で対応
-googleマップ リスト エクスポート,14,56,70,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
+googleマップ リスト エクスポート,14,56,70,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 営業マップ,10,40,50,指名検索,指名,高,トップページ,済,トップで対応
 外回り 営業 アプリ,10,40,50,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,kojin-eigyo-dougu,一部,新規記事（外回り営業）に含める
 営業 ルート 最適化,10,40,50,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
 営業 見える化,10,40,50,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,chizu-mieruka,済,既存記事で対応
 訪問件数,10,40,50,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,houmon-kensu-meyasu,済,既存記事で対応
 営業 断り文句,10,40,50,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,中,kotowari-monku-taiou,済,既存記事で対応
-googleマップ 保存 色分け,10,40,50,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に色分け（アイコン）手順を追記
+googleマップ 保存 色分け,10,40,50,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 不動産 追客,10,40,50,業種別,ハウツー,中,fudousan-tsuikyaku,済,既存記事で対応
 営業 リスト 管理,8,32,40,営業リスト,ハウツー,中,eigyo-list-tsukurikata,済,既存記事で対応
 営業日報 例文,8,32,40,営業日報,ハウツー,中,eigyo-nippo-kakikata,済,リライト：テンプレートをコピーできる形で載せる
@@ -136,7 +136,7 @@ googleマップ 保存 色分け,10,40,50,Googleマップ／保存・リスト,�
 営業 優先順位,4,16,20,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,yuusen-juni-tsukekata,済,既存記事で対応
 営業 再訪問,4,16,20,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,saihou-timing,済,既存記事で対応
 グーグルマップ ルート 最適化,4,16,20,ルート作成・最適化,ハウツー,高,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
-googleマップ 共有 リンク,4,16,20,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
+googleマップ 共有 リンク,4,16,20,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 営業 段取り,4,16,20,営業の計画・段取り,ハウツー,高,eigyo-dandori,済,既存記事で対応
 営業 アプリ おすすめ,2,8,10,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
 営業 効率化 アプリ,2,8,10,営業効率化,ハウツー／商用,中,idoujikan-katsuyou / eigyo-dandori,一部,新規（B）：営業効率化の方法（移動・記録・優先度のハブ記事）
@@ -172,7 +172,7 @@ iphone 位置情報 リマインダー,,,,位置情報通知・リマインダ�
 訪問 計画,,,,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,houmon-keikaku-tatekata,済,既存記事で対応
 訪問 計画 表 テンプレート,,,,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,houmon-keikaku-tatekata,済,既存記事で対応
 googleマップ ピン 留め,,,,Googleマップ／ピン,ハウツー,高,googlemap-pin-fukusu,一部,googlemap-pin-fukusu で一部（保存して地図に残す方法）
-googleマップ 保存 メモ,,,,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
+googleマップ 保存 メモ,,,,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 googleマップ 近くに来たら通知,,,,位置情報通知・リマインダー,ハウツー,高,chikaku-notification-shikumi,済,既存記事で対応
 googleマップ 複数 目的地,,,,ルート作成・最適化,ハウツー,高,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
 保険営業 アプリ,,,,業種別,商用（アプリ探し）,中,hoken-mikomi-kanri,一部,既存記事で一部対応
@@ -180,7 +180,7 @@ mr 訪問管理,,,,業種別,商用（アプリ探し）,中,mr-houmon-keikaku,�
 リフォーム 営業 アプリ,,,,業種別,商用（アプリ探し）,中,reform-eigyo-tsuikyaku,一部,既存記事で一部対応
 営業 地図 作り方,,,,営業・地図アプリ（指名・比較）,ハウツー,高,chizu-mieruka,済,既存記事で対応
 マイマップ ピン 色分け,,,,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
-googleマップ 保存リスト,,,,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,一部,リライト（S）：googlemap-list-kinou に共有・色分け・エクスポートを追記
+googleマップ 保存リスト,,,,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 マイマップ 複数 ピン,,,,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
 訪問ルート 作成,,,,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
 アフターフォロー 営業,,,,顧客フォロー,ハウツー,中,after-follow-yarikata,済,既存記事で対応
