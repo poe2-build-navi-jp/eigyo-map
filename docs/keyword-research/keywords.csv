@@ -7,10 +7,10 @@ sfa,33000,132000,165000,CRM・SFA・営業ツール,商用（法人向け）,低
 ルート営業,1620,6480,8100,ルート営業,情報収集,中,route-eigyo-towa / route-eigyo-mawarikata / shokuhin-route-houmon / oroshi-uri-route,済,入口記事「ルート営業とは」（route-eigyo-towa）で対応（12/10）。回り方・業種別の記事へ内部リンクで送る
 飛び込み営業,1620,6480,8100,飛び込み営業,情報収集,中,tobikomi-eigyo-kotsu / tobikomi-houmon-kiroku / tobikomi-saihou,済,入口記事「飛び込み営業のコツ」（tobikomi-eigyo-kotsu）で対応（12/10）。記録・再訪の記事へ内部リンクで送る
 名刺管理,1080,4320,5400,名刺管理,商用,低,meishi-no-yama,一部,正面からは狙わない。2026-12-10 meishi-no-yama のタイトルに「名刺管理」を入れた
-顧客管理アプリ,580,2320,2900,顧客管理アプリ,商用（アプリ探し）,中,kojin-kokyaku-kanri / kojin-eigyo-dougu,一部,リライト（B）：kojin-eigyo-dougu を「個人事業主・ひとり営業の顧客管理アプリの選び方」に寄せる（kojin-kokyaku-kanri は始め方のまま。新しい記事は増やさない）
+顧客管理アプリ,580,2320,2900,顧客管理アプリ,商用（アプリ探し）,中,kojin-eigyo-dougu / kojin-kokyaku-kanri,済,kojin-eigyo-dougu をリライトし、タイトル先頭を「顧客管理アプリの選び方」に（12/10 B1）。上位はCRMの比較サイトが強い
 マイマップ 作り方,580,2320,2900,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
-顧客管理,580,2320,2900,顧客管理アプリ,商用（アプリ探し）,中,kojin-kokyaku-kanri / kojin-eigyo-dougu,一部,リライト（B）：kojin-eigyo-dougu を「個人事業主・ひとり営業の顧客管理アプリの選び方」に寄せる（kojin-kokyaku-kanri は始め方のまま。新しい記事は増やさない）
-顧客管理 アプリ,480,1920,2400,顧客管理アプリ,商用（アプリ探し）,中,kojin-kokyaku-kanri / kojin-eigyo-dougu,一部,リライト（B）：kojin-eigyo-dougu を「個人事業主・ひとり営業の顧客管理アプリの選び方」に寄せる（kojin-kokyaku-kanri は始め方のまま。新しい記事は増やさない）
+顧客管理,580,2320,2900,顧客管理アプリ,商用（アプリ探し）,中,kojin-eigyo-dougu / kojin-kokyaku-kanri,一部,kojin-eigyo-dougu をアプリの選び方としてリライト（12/10 B1）。「顧客管理」単体は意味・定義を調べる意図が広いため一部のまま
+顧客管理 アプリ,480,1920,2400,顧客管理アプリ,商用（アプリ探し）,中,kojin-eigyo-dougu / kojin-kokyaku-kanri,済,kojin-eigyo-dougu をリライトし、タイトル先頭を「顧客管理アプリの選び方」に（12/10 B1）。上位はCRMの比較サイトが強い
 googleマップ マイマップ,480,1920,2400,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
 営業日報,380,1520,1900,営業日報,ハウツー,中,eigyo-nippo-kakikata,済,既存記事で対応（2026-12-10 コピーして使えるテンプレートを追加）
 訪問営業,380,1520,1900,訪問営業,ハウツー,中,houmon-eigyo-towa,済,入口記事「訪問営業とは」（houmon-eigyo-towa）で対応（12/10）
@@ -38,17 +38,17 @@ googleマップ ピン,176,704,880,Googleマップ／ピン,ハウツー,高,goo
 googleマップ リスト,118,472,590,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 グーグルマップ 保存,118,472,590,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 グーグルマップ ピン 複数,118,472,590,Googleマップ／ピン,ハウツー,高,googlemap-pin-fukusu,済,既存記事で対応（2026-12-10 公開）
-ルート作成 アプリ,118,472,590,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
+ルート作成 アプリ,118,472,590,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,済,junkai-route-kumikata をリライト（12/10 B4）。Googleマップの経由地とルート作成アプリの使い分けの節を追加。上位は専用のルート作成アプリが強く、順位は見込みにくい
 見込み客,118,472,590,見込み客・商談管理,情報収集,中,mikomi-kyaku-kanri,一部,用語の意味を調べる検索も多い。記事冒頭に短い定義を置く
 訪問営業 コツ,96,384,480,訪問営業,ハウツー,中,houmon-eigyo-towa / eigyo-no-kotsu,済,houmon-eigyo-towa の05章（訪問ならではの3つのコツ）で対応（12/10）。営業全般のコツは eigyo-no-kotsu
-営業 効率化,96,384,480,営業効率化,ハウツー／商用,中,idoujikan-katsuyou / eigyo-dandori,一部,新規（B）：営業効率化の方法（移動・記録・優先度のハブ記事）
+営業 効率化,96,384,480,営業効率化,ハウツー／商用,中,eigyo-kouritsuka / idoujikan-katsuyou / eigyo-dandori,済,新規 eigyo-kouritsuka（営業効率化の方法）で対応（12/10 B2）
 グーグルマップ ピン,96,384,480,Googleマップ／ピン,ハウツー,高,googlemap-pin-fukusu,一部,googlemap-pin-fukusu で一部（赤いピンの立て方と残し方）。単体語はピンの消し方・共有など幅広い
 営業計画,96,384,480,営業の計画・段取り,ハウツー,中,eigyo-keikaku-tatekata,済,既存記事で対応
 福祉用具 営業,96,384,480,業種別,情報収集（キャリア含む）,中,fukushi-yougu-teiki,一部,転職・仕事内容の検索も多い。訪問先管理の切り口で拾う
-顧客管理 アプリ 無料,64,256,320,顧客管理アプリ,商用（アプリ探し）,中,kojin-kokyaku-kanri / kojin-eigyo-dougu,一部,リライト（B）：kojin-eigyo-dougu を「個人事業主・ひとり営業の顧客管理アプリの選び方」に寄せる（kojin-kokyaku-kanri は始め方のまま。新しい記事は増やさない）
-営業 アプリ,64,256,320,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
+顧客管理 アプリ 無料,64,256,320,顧客管理アプリ,商用（アプリ探し）,中,kojin-eigyo-dougu / kojin-kokyaku-kanri,済,kojin-eigyo-dougu の03章（無料で始める方法）で対応（12/10 B1）
+営業 アプリ,64,256,320,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
 営業リスト 作り方,64,256,320,営業リスト,ハウツー,中,eigyo-list-tsukurikata,済,既存記事で対応
-営業 個人事業主,64,256,320,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,中,kojin-eigyo-dougu,一部,既存記事をリライト
+営業 個人事業主,64,256,320,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,中,kojin-eigyo-dougu,一部,kojin-eigyo-dougu のタイトルに「個人事業主」を入れた（12/10 B1）。「個人事業主の営業のやり方」の意図までは受けていない
 googleマップ リスト 色分け,64,256,320,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 マイマップ アプリ,64,256,320,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
 訪問 マナー,64,256,320,営業マナー,ハウツー,中,houmon-mana,済,既存記事で対応
@@ -58,7 +58,7 @@ crm 無料,52,208,260,CRM・SFA・営業ツール,商用（法人向け）,低,,
 営業リスト テンプレート,52,208,260,営業リスト,ハウツー,中,eigyo-list-tsukurikata,済,既存記事で対応
 営業 報告,52,208,260,営業報告,ハウツー,中,eigyo-houkoku-kakikata,済,既存記事で対応
 営業日報 アプリ,42,168,210,営業日報,ハウツー,中,eigyo-nippo-kakikata,済,既存記事で対応（2026-12-10 コピーして使えるテンプレートを追加）
-マッピング ツール,42,168,210,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
+マッピング ツール,42,168,210,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
 営業日報 書き方,42,168,210,営業日報,ハウツー,中,eigyo-nippo-kakikata,済,既存記事で対応（2026-12-10 コピーして使えるテンプレートを追加）
 ルート営業 コツ,42,168,210,ルート営業,ハウツー,中,route-eigyo-mawarikata,済,既存記事で対応
 マイマップ 使い方,42,168,210,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
@@ -84,8 +84,8 @@ sfa 無料,28,112,140,CRM・SFA・営業ツール,商用（法人向け）,低,,
 訪問記録,22,88,110,商談メモ・訪問記録,ハウツー,高,tantousha-memo-nokoshikata / tobikomi-houmon-kiroku / houmonbi-kiroku,済,既存記事で対応（2026-12-10 tantousha-memo-nokoshikata のタイトルを「訪問記録の書き方」に変更）
 営業 引き継ぎ,22,88,110,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,houmonsaki-hikitsugi,済,既存記事で対応
 訪問看護 スケジュール 管理,22,88,110,業種別,商用（アプリ探し）,中,fukushi-yougu-teiki,一部,訪問介護の記事で一部。訪問看護は対象外
-営業 管理 アプリ,18,72,90,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-営業 効率化 ツール,18,72,90,営業効率化,ハウツー／商用,中,idoujikan-katsuyou / eigyo-dandori,一部,新規（B）：営業効率化の方法（移動・記録・優先度のハブ記事）
+営業 管理 アプリ,18,72,90,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+営業 効率化 ツール,18,72,90,営業効率化,ハウツー／商用,中,eigyo-kouritsuka / idoujikan-katsuyou / eigyo-dandori,済,eigyo-kouritsuka の06章（ムダ別の効率化ツール）で対応（12/10 B2）
 行きたい場所 リスト アプリ,18,72,90,行きたい場所リスト（一般向け）,商用（アプリ探し）,中,,なし,営業以外の利用者向け。後回し（ブランドの軸がぶれるため）
 営業 顧客管理 エクセル,18,72,90,顧客管理（エクセル・台帳）,ハウツー,中,kokyaku-daicho-tsukurikata / excel-kara-norikae,済,既存記事で対応（2026-12-10 kokyaku-daicho-tsukurikata のタイトル変更・エクセルの節を追加）
 営業 管理表,18,72,90,顧客管理（エクセル・台帳）,ハウツー,中,kokyaku-daicho-tsukurikata / excel-kara-norikae,済,既存記事で対応（2026-12-10 kokyaku-daicho-tsukurikata のタイトル変更・エクセルの節を追加）
@@ -94,15 +94,15 @@ sfa 無料,28,112,140,CRM・SFA・営業ツール,商用（法人向け）,低,,
 営業 目標管理,18,72,90,営業の計画・段取り,ハウツー,中,eigyo-norma-mokuhyou,済,既存記事で対応
 複合機 営業,18,72,90,業種別,情報収集（キャリア含む）,中,oa-kiki-shinki-kaitaku,一部,キャリアの検索も多い。新規開拓の切り口で拾う
 食品 ルート営業,18,72,90,業種別,情報収集（キャリア含む）,中,shokuhin-route-houmon,済,既存記事で対応
-営業 地図,14,56,70,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
+営業 地図,14,56,70,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
 顧客管理 アプリ 個人,14,56,70,顧客管理アプリ,商用（アプリ探し）,中,kojin-kokyaku-kanri / kojin-eigyo-dougu,済,既存記事で対応
-地図 ピン アプリ,14,56,70,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,chizu-mieruka,一部,トップ・chizu-mieruka で拾う
+地図 ピン アプリ,14,56,70,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
 訪問記録 書き方,14,56,70,商談メモ・訪問記録,ハウツー,高,tantousha-memo-nokoshikata / tobikomi-houmon-kiroku / houmonbi-kiroku,済,既存記事で対応（2026-12-10 tantousha-memo-nokoshikata のタイトルを「訪問記録の書き方」に変更）
 営業 引継ぎ 挨拶,14,56,70,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,houmonsaki-hikitsugi,済,既存記事で対応
 googleマップ リスト エクスポート,14,56,70,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 営業マップ,10,40,50,指名検索,指名,高,トップページ,済,トップで対応
 外回り 営業 アプリ,10,40,50,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,sotomawari-eigyo-kouritsu / kojin-eigyo-dougu,済,sotomawari-eigyo-kouritsu の05章（用途別のアプリ）で対応（12/10）
-営業 ルート 最適化,10,40,50,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
+営業 ルート 最適化,10,40,50,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,済,junkai-route-kumikata をリライト（12/10 B4）。Googleマップの経由地とルート作成アプリの使い分けの節を追加
 営業 見える化,10,40,50,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,chizu-mieruka,済,既存記事で対応
 訪問件数,10,40,50,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,houmon-kensu-meyasu,済,既存記事で対応
 営業 断り文句,10,40,50,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,中,kotowari-monku-taiou,済,既存記事で対応
@@ -115,46 +115,46 @@ googleマップ 保存 色分け,10,40,50,Googleマップ／保存・リスト,�
 ポスティング 地図 アプリ,8,32,40,業種別,商用（アプリ探し）,中,,なし,検索数は小さい。ポスティングだけは使い方記事で拾える余地あり
 保険営業 見込み客,8,32,40,業種別,ハウツー,中,hoken-mikomi-kanri,済,既存記事で対応
 営業 メモ,8,32,40,商談メモ・訪問記録,ハウツー,高,tantousha-memo-nokoshikata,済,既存記事で対応
-営業 管理 アプリ 無料,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-営業 訪問 管理 アプリ,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-営業 地図 アプリ,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-営業 顧客 管理 アプリ,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
+営業 管理 アプリ 無料,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,eigyo-chizu-app-erabikata の03章（無料で使える地図ツール）で対応（12/10 B3）
+営業 訪問 管理 アプリ,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+営業 地図 アプリ,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+営業 顧客 管理 アプリ,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka / kojin-eigyo-dougu,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）。顧客管理アプリとしての選び方は kojin-eigyo-dougu
 営業 スケジュール 管理 アプリ,6,24,30,営業・地図アプリ（指名・比較）,商用（アプリ探し）,中,トップページ,一部,トップ・chizu-mieruka で拾う
 訪問記録 アプリ,6,24,30,商談メモ・訪問記録,ハウツー,高,tantousha-memo-nokoshikata / tobikomi-houmon-kiroku / houmonbi-kiroku,一部,新規は作らない（記録・メモの記事が日報を含めて5本あり重複しやすい）。tantousha-memo-nokoshikata に「訪問記録」の言葉を入れる
 位置情報 リマインダー,6,24,30,位置情報通知・リマインダー,ハウツー,高,chikaku-notification-shikumi,済,既存記事で対応
 営業 移動時間,6,24,30,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,idoujikan-katsuyou,済,既存記事で対応
 見込み客 管理,6,24,30,見込み客・商談管理,ハウツー,中,mikomi-kyaku-kanri,済,既存記事で対応
-訪問管理 アプリ,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-訪問管理,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-営業 地図 マッピング,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-顧客管理 地図,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,chizu-mieruka,一部,トップ・chizu-mieruka で拾う
-営業 アプリ 無料,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
+訪問管理 アプリ,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+訪問管理,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+営業 地図 マッピング,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+顧客管理 地図,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+営業 アプリ 無料,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,eigyo-chizu-app-erabikata の03章（無料で使える地図ツール）で対応（12/10 B3）
 商談メモ アプリ,4,16,20,商談メモ・訪問記録,ハウツー,中,shoudan-memo-kakikata,済,既存記事で対応
-地図 顧客管理 フリー ソフト,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,chizu-mieruka,一部,トップ・chizu-mieruka で拾う
-ルート 最適化 アプリ,4,16,20,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
+地図 顧客管理 フリー ソフト,4,16,20,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,eigyo-chizu-app-erabikata の03章（無料で使える地図ツール）で対応（12/10 B3）
+ルート 最適化 アプリ,4,16,20,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,済,junkai-route-kumikata をリライト（12/10 B4）。Googleマップの経由地とルート作成アプリの使い分けの節を追加
 断り文句 切り返し,4,16,20,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,中,kotowari-monku-taiou,済,既存記事で対応
 営業 優先順位,4,16,20,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,yuusen-juni-tsukekata,済,既存記事で対応
 営業 再訪問,4,16,20,営業ノウハウ（手土産・引き継ぎ等）,ハウツー,高,saihou-timing,済,既存記事で対応
-グーグルマップ ルート 最適化,4,16,20,ルート作成・最適化,ハウツー,高,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
+グーグルマップ ルート 最適化,4,16,20,ルート作成・最適化,ハウツー,高,junkai-route-kumikata / route-eigyo-mawarikata,済,junkai-route-kumikata をリライト（12/10 B4）。Googleマップの経由地とルート作成アプリの使い分けの節を追加
 googleマップ 共有 リンク,4,16,20,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 営業 段取り,4,16,20,営業の計画・段取り,ハウツー,高,eigyo-dandori,済,既存記事で対応
-営業 アプリ おすすめ,2,8,10,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-営業 効率化 アプリ,2,8,10,営業効率化,ハウツー／商用,中,idoujikan-katsuyou / eigyo-dandori,一部,新規（B）：営業効率化の方法（移動・記録・優先度のハブ記事）
+営業 アプリ おすすめ,2,8,10,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+営業 効率化 アプリ,2,8,10,営業効率化,ハウツー／商用,中,eigyo-kouritsuka / idoujikan-katsuyou / eigyo-dandori,済,eigyo-kouritsuka の06章（ムダ別の効率化ツール）で対応（12/10 B2）
 iphone 地図 ピン 複数,2,8,10,Googleマップ／ピン,ハウツー,高,googlemap-pin-fukusu,一部,googlemap-pin-fukusu で一部。iPhone標準の「マップ」アプリは扱っていない
 不動産 営業 アプリ,2,8,10,業種別,商用（アプリ探し）,中,fudousan-tsuikyaku,一部,既存記事で一部対応
 営業報告 書き方,2,8,10,営業報告,ハウツー,中,eigyo-houkoku-kakikata,済,既存記事で対応
 保守点検 管理,2,8,10,業種別,ハウツー,中,hoshu-tenken-teiki,済,既存記事で対応
 テレアポ 訪問,2,8,10,テレアポ,ハウツー,中,teleapo-houmon-tsukaiwake,済,既存記事で対応
-営業 訪問先 管理,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ,一部,トップ・chizu-mieruka で拾う
-訪問 営業 地図 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ,一部,トップ・chizu-mieruka で拾う
-ルート 営業 地図 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ,一部,トップ・chizu-mieruka で拾う
-営業 アプリ 個人,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ / chizu-mieruka,一部,トップ・chizu-mieruka で拾う。新規（B）：営業向け地図アプリの選び方（比較）を作ると効く
-飛び込み 営業 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ,一部,トップ・chizu-mieruka で拾う
-訪問 営業 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ,一部,トップ・chizu-mieruka で拾う
-ルート 営業 管理 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,トップページ,一部,トップ・chizu-mieruka で拾う
+営業 訪問先 管理,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+訪問 営業 地図 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+ルート 営業 地図 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+営業 アプリ 個人,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+飛び込み 営業 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+訪問 営業 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
+ルート 営業 管理 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
 訪問 スケジュール 管理 アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,中,トップページ,一部,トップ・chizu-mieruka で拾う
-顧客 住所 地図 プロット,,,,顧客管理アプリ,商用（アプリ探し）,中,kojin-kokyaku-kanri / kojin-eigyo-dougu,一部,リライト（B）：kojin-eigyo-dougu を「個人事業主・ひとり営業の顧客管理アプリの選び方」に寄せる（kojin-kokyaku-kanri は始め方のまま。新しい記事は増やさない）
-地図 ピン 留め アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,chizu-mieruka,一部,トップ・chizu-mieruka で拾う
+顧客 住所 地図 プロット,,,,顧客管理アプリ,商用（アプリ探し）,中,googlemap-pin-fukusu / mymap-tsukurikata / eigyo-chizu-app-erabikata,済,住所リストを地図に表示する方法は googlemap-pin-fukusu・mymap-tsukurikata、道具の選び方は eigyo-chizu-app-erabikata で対応（12/10）
+地図 ピン 留め アプリ,,,,営業・地図アプリ（指名・比較）,商用（アプリ探し）,高,eigyo-chizu-app-erabikata / chizu-mieruka,済,新規 eigyo-chizu-app-erabikata（営業の地図アプリ・マッピングツールの選び方）で対応（12/10 B3）
 行きたいお店 リスト アプリ,,,,行きたい場所リスト（一般向け）,商用（アプリ探し）,中,,なし,営業以外の利用者向け。後回し（ブランドの軸がぶれるため）
 iphone 位置情報 リマインダー,,,,位置情報通知・リマインダー,ハウツー,高,chikaku-notification-shikumi,済,既存記事で対応
 リマインダー 位置情報 通知,,,,位置情報通知・リマインダー,ハウツー,高,chikaku-notification-shikumi,済,既存記事で対応
@@ -174,7 +174,7 @@ iphone 位置情報 リマインダー,,,,位置情報通知・リマインダ�
 googleマップ ピン 留め,,,,Googleマップ／ピン,ハウツー,高,googlemap-pin-fukusu,一部,googlemap-pin-fukusu で一部（保存して地図に残す方法）
 googleマップ 保存 メモ,,,,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 googleマップ 近くに来たら通知,,,,位置情報通知・リマインダー,ハウツー,高,chikaku-notification-shikumi,済,既存記事で対応
-googleマップ 複数 目的地,,,,ルート作成・最適化,ハウツー,高,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
+googleマップ 複数 目的地,,,,ルート作成・最適化,ハウツー,高,junkai-route-kumikata / route-eigyo-mawarikata,済,junkai-route-kumikata をリライト（12/10 B4）。Googleマップの経由地とルート作成アプリの使い分けの節を追加
 保険営業 アプリ,,,,業種別,商用（アプリ探し）,中,hoken-mikomi-kanri,一部,既存記事で一部対応
 mr 訪問管理,,,,業種別,商用（アプリ探し）,中,mr-houmon-keikaku,済,既存記事で対応
 リフォーム 営業 アプリ,,,,業種別,商用（アプリ探し）,中,reform-eigyo-tsuikyaku,一部,既存記事で一部対応
@@ -182,7 +182,7 @@ mr 訪問管理,,,,業種別,商用（アプリ探し）,中,mr-houmon-keikaku,�
 マイマップ ピン 色分け,,,,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
 googleマップ 保存リスト,,,,Googleマップ／保存・リスト,ハウツー,高,googlemap-list-kinou,済,既存記事で対応（2026-12-10 リライト）
 マイマップ 複数 ピン,,,,Googleマップ／マイマップ,ハウツー,高,mymap-tsukurikata,済,既存記事で対応（2026-12-10 公開）
-訪問ルート 作成,,,,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,一部,リライト：junkai-route-kumikata に「ルート作成アプリ・Googleマップの複数目的地との使い分け」の節を足す
+訪問ルート 作成,,,,ルート作成・最適化,商用／ハウツー,中,junkai-route-kumikata / route-eigyo-mawarikata,済,junkai-route-kumikata をリライト（12/10 B4）。Googleマップの経由地とルート作成アプリの使い分けの節を追加
 アフターフォロー 営業,,,,顧客フォロー,ハウツー,中,after-follow-yarikata,済,既存記事で対応
 訪問計画 立て方,,,,営業の計画・段取り,ハウツー,高,houmon-keikaku-tatekata,済,既存記事で対応
 巡回ルート,,,,ルート作成・最適化,ハウツー,高,junkai-route-kumikata,済,既存記事で対応
